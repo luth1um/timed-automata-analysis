@@ -7,7 +7,7 @@
     "start": "vite",
     "clean": "node -e \"['dist', 'playwright-report', 'test-results'].forEach(p => fs.rmSync(p, { recursive: true, force: true }))\"",
     "build": "tsc && vite build",
-    "format": "prettier --write \"./**/*.{css,html,js,cjs,json,md,ts,tsx,yaml}\"",
+    "format": "prettier --write --list-different .",
     "lint": "eslint . --fix --report-unused-disable-directives",
     "test": "vitest run",
     "e2e": "playwright test",
